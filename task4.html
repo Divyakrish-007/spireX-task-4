@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Interactive Profile</title>
+
+    <style>
+        body {
+            background-color: #eaf0f8;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .profile-card {
+            background-color: white;
+            width: 350px;
+            margin: 50px auto;
+            padding: 30px;
+            border: 2px solid #d5deed;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #253b70;
+            font-size: 27px;
+        }
+
+        h3 {
+            color: #555;
+            font-size: 15px;
+        }
+
+        p {
+            color: #444;
+            font-size: 16px;
+        }
+
+        h2 {
+            color: #253b70;
+        }
+
+        ul {
+            text-align: left;
+            display: inline-block;
+        }
+
+        li {
+            margin: 8px;
+            color: #444;
+        }
+
+        button {
+            background-color: #3659a8;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #203d7d;
+        }
+
+        #message {
+            color: green;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="profile-card">
+
+        <h1>Divya Krishnamoorthi</h1>
+
+        <h3>Computer and Communication Engineering Student</h3>
+
+        <p>
+            Hello! I am Divya. I am interested in web development
+            and learning new technologies.
+        </p>
+
+        <h2>My Skills</h2>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Java</li>
+        </ul>
+
+        <br><br>
+
+        <button onclick="showMessage()">Click Me</button>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script>
+        let name = "Divya";
+        const college = "V.S.B Engineering College";
+
+        let age = 20;
+        let isStudent = true;
+
+        console.log("Name: " + name);
+        console.log("College: " + college);
+        console.log("Age: " + age);
+        console.log("Student: " + isStudent);
+
+        function showMessage() {
+            document.getElementById("message").innerHTML =
+                "Hello " + name + "! Welcome to my profile.";
+        }
+    </script>
+
+</body>
+</html>
