@@ -31,6 +31,6 @@ This is a simple Interactive Profile Page created using HTML, CSS, and JavaScrip
 3. Click the **Click Me** button to see the message.
 
 ### Created By
-Divya Krishnamoorthi
+Divya K
 
 Computer and Communication Engineering Student
